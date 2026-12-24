@@ -190,6 +190,7 @@ function start(){
     if(love===100){stop();$('level').textContent='Overflowing! My love for you has no limit, Janeman.';show()}
   },50);
 }
+const h=$('heart');
 h.onpointerdown=start;h.onpointerup=h.onpointerleave=h.onpointercancel=h.onblur=stop;
 h.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();start()}};h.onkeyup=stop;
 h.oncontextmenu=e=>e.preventDefault();
